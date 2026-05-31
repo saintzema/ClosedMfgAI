@@ -1,0 +1,21 @@
+# ClosedMfgAI — NEU Surface Defect Database config
+# Dataset: https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database
+# Paper: Song & Yan (2013) Applied Surface Science 285:858-864
+
+path: /content/NEU_YOLO   # update to your local path
+train: train/images
+val:   val/images
+
+nc: 6
+names:
+  0: crazing
+  1: inclusion
+  2: patches
+  3: pitted_surface
+  4: rolled-in_scale
+  5: scratches
+
+# Class difficulty (from our benchmark):
+# Easy   (mAP@0.5 > 84%): patches, scratches
+# Medium (mAP@0.5 60-84%): pitted_surface, inclusion
+# Hard   (mAP@0.5 < 56%): rolled-in_scale, crazing
