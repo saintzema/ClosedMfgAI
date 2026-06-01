@@ -7,7 +7,7 @@
 ### Real-Time Closed-Loop AI for Manufacturing Quality Control
 #### Computer Vision Defect Detection · LLM Process Optimization · Edge Deployment
 
-[![arXiv](https://img.shields.io/badge/arXiv-Paper%201-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/XXXX.XXXXX)
+[![arXiv](https://img.shields.io/badge/arXiv-Paper%201-b31b1b?style=flat-square&logo=arxiv)](https://doi.org/10.5281/zenodo.20476728, https://arxiv.org/abs/XXXX.XXXXX)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue?style=flat-square)](https://python.org)
 [![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-FF6B6B?style=flat-square)](https://ultralytics.com)
